@@ -1,0 +1,22 @@
+{
+  "slots": [
+    { "id": "section-hero", "query": "cozy independent bookstore interior warm shelves", "orientation": "landscape" },
+    { "id": "section-about-hero", "query": "bookshop reading nook vintage books warm light", "orientation": "landscape" },
+    { "id": "section-services-hero", "query": "bookstore shelves stacked books spines", "orientation": "landscape" },
+    { "id": "section-work-hero", "query": "bookstore author event crowd reading evening", "orientation": "landscape" },
+    { "id": "section-contact-hero", "query": "bookshop storefront window street neighborhood", "orientation": "landscape" },
+    { "id": "section-cta", "query": "open book pages candle warm cozy reading", "orientation": "landscape" },
+    { "id": "og-image", "query": "independent bookstore interior blue hour warm", "orientation": "landscape" },
+    { "id": "service-new-arrivals", "query": "new hardcover books display table bookstore", "orientation": "landscape" },
+    { "id": "service-used-rare", "query": "antique rare books old leather bound shelf", "orientation": "landscape" },
+    { "id": "service-staff-picks", "query": "handwritten book recommendation card shelf bookstore", "orientation": "landscape" },
+    { "id": "service-author-events", "query": "author reading microphone bookstore evening audience", "orientation": "landscape" },
+    { "id": "service-reading-club", "query": "book club people coffee discussion table books", "orientation": "landscape" },
+    { "id": "gallery-1", "query": "bookstore aisle tall shelves warm", "orientation": "portrait" },
+    { "id": "gallery-2", "query": "stack of books table reading glasses", "orientation": "landscape" },
+    { "id": "gallery-3", "query": "cozy armchair reading corner bookshop", "orientation": "portrait" },
+    { "id": "gallery-4", "query": "coffee and book on wooden table", "orientation": "landscape" },
+    { "id": "gallery-5", "query": "bookstore window display evening light", "orientation": "landscape" },
+    { "id": "gallery-6", "query": "hands holding open book pages", "orientation": "portrait" }
+  ]
+}

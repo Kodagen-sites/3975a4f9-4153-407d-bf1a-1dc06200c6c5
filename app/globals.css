@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-color: #070B18;
+  --primary-color: #3B6FE0;
+  --accent-color: #7FA8FF;
+  --ink-color: #04060F;
+  --color-primary: #3B6FE0;
+}
+
+html,
+body {
+  background: var(--bg-color);
+  color: white;
+  font-family: var(--font-body, "Inter", system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Section rhythm — every page section uses this vertical padding */
+.section-pad {
+  padding-top: clamp(48px, 6vw, 96px);
+  padding-bottom: clamp(48px, 6vw, 96px);
+}
+
+.cinematic-scroll::-webkit-scrollbar {
+  display: none;
+}
+.cinematic-scroll {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: var(--primary-color);
+  color: var(--bg-color);
+}
+
+body {
+  overflow-x: hidden;
+}
